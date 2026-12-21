@@ -1,32 +1,17 @@
 # Changelog
 
-All notable user-facing changes to **DLIIIV OS** releases are listed here.
+## [2.0.0] - 2026-12-22
+### Major Release: Complete Standalone OS
+- **Standalone Boot Architecture**: Replaced all EmulationStation / dArkOS4clone boot hooks, drop-ins, scripts, and branding with native `dliiiv-os.service`, `dliiiv-powerd.service`, `dliiiv-hw-init.service`, `dliiiv-bootsplash.service`, and `/opt/dliiiv/dliiiv_launch.sh` (direct sysfs CPU/GPU scaling, zero `perfmax`/`perfnorm` dependency).
+- **PrismFX Zero-Lag Rendering Engine**: Enabled SDL2 `opengles2` + `SDL_RENDER_BATCHING`, eliminated the 60 Hz CPU background texture rebake bottleneck by moving ambient halos to GPU `g_tex_glow` sprites, throttled async cover uploads to 1/frame, and optimized Light theme shadows for rock-solid 60 FPS on RK3326 / Mali-G31 MP2.
+- **Built-in File Manager (`Files` tab)**: Added dual-pane pure-C gamepad file explorer with Quick Places rail, SD storage usage meter, Copy/Cut/Paste, Rename & New Folder (on-screen keyboard), Delete confirmation, ZIP extraction, Image Preview + Set as Wallpaper, TTF/OTF font install, MP4 play / Set as Boot Video, Audio playback, and scrollable Text/Config viewer. All file operations use `fork()`/`execvp()` for shell-injection safety.
+- **iPhone-Style Battery Pill Capsule**: Replaced plain text battery readout with a rounded metallic capsule, right terminal nub, color-coded inner fill bar, centered percentage, and animated charging bolt/glow across the Top Bar and Power Menu.
+- **GitHub Brand Identity & Showcase**: Added official boot-matched `dliiiv-logo.png` banner and 7 native 1024&times;768 UI showcase screenshots.
+- **Removed**: Legacy EmulationStation launcher switching (`DLIIIV_USE_ES_FLAG`, `sys_switch_to_es`, `Switch to DLIIIV OS.sh`, `es_orig.sh`), `clone.sh`, `r36ux_rgb.sh`, `r36ux_ws2812.py`, `r36ux_rgb_hotkey.py`, `es-status-daemon.sh`, and `r36s_perf_apply.sh`.
 
-## [Unreleased]
-- Future updates will be summarized here before each release tag.
+## [1.1.0] - 2026-12-21
+- Added 6 signature themes (`Liquid Glass`, `Ivory Light`, `Obsidian Dark`, `Abyssal Aurora`, `Solar Ember`, `Cyber Prism`), hot-swappable fonts, custom boot animation videos, dynamic art-sync background lighting, and PS5/Xbox-style UI sound pack engine.
+- Replaced "Welcome to dArkOS" splash and upgraded DLIIIV OS welcome screen.
 
-## [1.1.0] - 2026-12-22
-
-Theme, Sound & Atmosphere Overhaul for the R36 Ultra X.
-
-### Features
-- **6 Original Signature Themes:** `Liquid Glass` (default), `Ivory Light`, `Obsidian Dark`, `Abyssal Aurora`, `Solar Ember`, and `Cyber Prism` with refractive glass sheen, customizable glass depth, corner radius, and 12 accent palettes (`Follow RGB`, `Follow Game Art`, and 10 curated pairs).
-- **Dynamic Background Lighting:** Extracts dominant colors from your focused game box art/cover to drive cross-faded volumetric light ribbons and atmospheric washes behind the UI.
-- **Console UI Sound Packs:** Choose between `Horizon Glass (PS5)`, `Velocity Carbon (Xbox)`, `Tactile Snap`, `Neon Synth`, `Silent`, or drop custom WAV packs into `/roms/themes/sounds/<pack>/`.
-- **Custom Fonts, Wallpapers & Boot Videos:** Live-switch fonts (`Inter Clean`, `VCR OSD Mono`, `Inter Display`, `JetBrains Mono`, or custom `.ttf`/`.otf`), wallpapers, and `.mp4` boot videos from `/roms/themes/`.
-- **Welcome Showcase & Theme Studio:** Theme-aware prism welcome screen with light curtains, bokeh motes, status capsule, and `Continue Playing` card, plus the new **System → `2. Theme & Sound`** studio with a live preview stage.
-- **Cleaner Boot:** Deployment profile removes leftover `"Welcome to dArkOS"` login banners, MOTDs, splash services, and legacy boot logos.
-
-## [1.0.0] - 2026-12-22
-
-Initial public binary release for the R36 Ultra X (1024×768, AArch64).
-
-### Features
-- **Launcher & Themes:** 60 FPS frontend with `Warm Light`, `Obsidian Dark`, `Deep Blue`, and `Dark Grey` themes, 10 accent colors, 3 Home layouts (Spotlight, Gallery, Grid), and 3 Library views (CoverFlow, Boxart Grid, Detailed List).
-- **RGB Lighting Studio:** 36 presets (18 solid + 18 dual-ring combos), 7 animation styles including audio-reactive Synth, custom RGB mixer, and global `FN + L3` / `FN + R3` hotkeys.
-- **Music Studio:** Real-time 5-band EQ, 32-band spectrum, 7 fullscreen visualizers (including Cassette Tape, Spinning Vinyl, and synced `.lrc` lyrics), playlist/queue editor with `.m3u` export, folder browser, A-B loop, speed modes, `+6 dB` boost, sleep timer, and RGB beat-sync.
-- **Movie Theater:** Video browser for `/roms/movies/` and `/roms/videos/` with poster thumbnails and optional `.srt` subtitles.
-- **PERUN-8 Pocket Groovebox:** Built-in 10-track synth groovebox with 8 synth drums, mono acid/bass synth, 4-voice poly synth, tape delay & reverb, 4 starter presets, Warm Grey & Cream themes, live oscilloscope, autosave, on-screen manual, and WAV bounce export.
-- **Wi-Fi & Wi-Fi Drop:** Built-in Wi-Fi manager with on-screen keyboard and PIN-protected wireless file uploads from phone or PC.
-- **Controls, Monitor & Gallery:** Universal and per-system button remapping, stick calibration, vibration intensity, live CPU/RAM/GPU/FPS/Wi-Fi graphs, and in-app screenshots gallery.
-- **Boot & Power Reliability:** Seamless boot splash transition, flicker-free long-press Power menu with smooth exit animation, mid-game power-off auto-resume, and frozen-game/crash reload prompt.
+## [1.0.0] - 2026-12-20
+- Initial DLIIIV OS release with native KMSDRM launcher, RGB Studio (36 presets), Music Studio with `.lrc` lyrics and 5-band EQ, Cinema video player, Wi-Fi Drop server, Controls & Remap, Live Performance Charts, Power Menu (>4s hold), and frozen-game recovery.
