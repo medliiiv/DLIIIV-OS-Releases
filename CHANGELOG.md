@@ -5,6 +5,18 @@ All notable user-facing changes to **DLIIIV OS** releases are listed here.
 ## [Unreleased]
 - Future updates will be summarized here before each release tag.
 
+## [1.1.0] - 2026-12-22
+
+Theme, Sound & Atmosphere Overhaul for the R36 Ultra X.
+
+### Features
+- **6 Original Signature Themes:** `Liquid Glass` (default), `Ivory Light`, `Obsidian Dark`, `Abyssal Aurora`, `Solar Ember`, and `Cyber Prism` with refractive glass sheen, customizable glass depth, corner radius, and 12 accent palettes (`Follow RGB`, `Follow Game Art`, and 10 curated pairs).
+- **Dynamic Background Lighting:** Extracts dominant colors from your focused game box art/cover to drive cross-faded volumetric light ribbons and atmospheric washes behind the UI.
+- **Console UI Sound Packs:** Choose between `Horizon Glass (PS5)`, `Velocity Carbon (Xbox)`, `Tactile Snap`, `Neon Synth`, `Silent`, or drop custom WAV packs into `/roms/themes/sounds/<pack>/`.
+- **Custom Fonts, Wallpapers & Boot Videos:** Live-switch fonts (`Inter Clean`, `VCR OSD Mono`, `Inter Display`, `JetBrains Mono`, or custom `.ttf`/`.otf`), wallpapers, and `.mp4` boot videos from `/roms/themes/`.
+- **Welcome Showcase & Theme Studio:** Theme-aware prism welcome screen with light curtains, bokeh motes, status capsule, and `Continue Playing` card, plus the new **System → `2. Theme & Sound`** studio with a live preview stage.
+- **Cleaner Boot:** Deployment profile removes leftover `"Welcome to dArkOS"` login banners, MOTDs, splash services, and legacy boot logos.
+
 ## [1.0.0] - 2026-12-22
 
 Initial public binary release for the R36 Ultra X (1024×768, AArch64).

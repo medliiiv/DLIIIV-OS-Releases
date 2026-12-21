@@ -9,7 +9,9 @@ Official binary releases for **DLIIIV OS** — a fast, lightweight 60 FPS handhe
 ---
 
 ## Highlights
-- **Fast 60 FPS Launcher:** Four switchable themes (`Warm Light`, `Obsidian Dark`, `Deep Blue`, `Dark Grey`), 10 accent colors, 3 Home layouts (Spotlight, Gallery, Grid), and 3 Library views (CoverFlow, Boxart Grid, Detailed List).
+- **Fast 60 FPS Launcher & Signature Themes (`v1.1.0`):** Six original themes (`Liquid Glass`, `Ivory Light`, `Obsidian Dark`, `Abyssal Aurora`, `Solar Ember`, `Cyber Prism`) with refractive sheen, 12 accents (incl. `Follow RGB` & `Follow Game Art`), dynamic box-art background lighting, hot-swappable fonts, 3 Home layouts, and 3 Library views.
+- **Console UI Sound Packs & Custom Boot Videos:** Pre-synthesized `Horizon Glass (PS5)`, `Velocity Carbon (Xbox)`, `Tactile Snap`, `Neon Synth`, and `Silent` packs plus custom WAV packs, wallpapers, fonts, and `.mp4` boot videos under `/roms/themes/`, managed live from **System → `2. Theme & Sound`**.
+- **Bespoke Welcome Screen:** Theme-aware prism diamond emblem, drifting bokeh motes, RGB ring sweep, welcome chime, live status capsule, and floating `Continue Playing` card.
 - **RGB Joystick Lighting:** 36 presets (18 solid + 18 dual-ring combos), 7 animation modes including audio-reactive Synth, custom color mixer, and instant `FN + L3` / `FN + R3` hotkeys.
 - **Music Studio & Visualizers:** 5-band real-time EQ, 32-band segmented spectrum, 7 fullscreen visualizers (including Cassette Tape, Spinning Vinyl, and synced `.lrc` lyrics), playlists with `.m3u` export, A-B loop, playback speed presets, sleep timer, and RGB beat-sync.
 - **Movie Theater:** Scans `/roms/movies/` and `/roms/videos/` with poster thumbnails and optional `.srt` subtitles.
