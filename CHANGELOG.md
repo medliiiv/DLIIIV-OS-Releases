@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.0] - 2026-12-22
+### Thermal, Power Menu & Clean ZyperOS Redesign
+- **Fixed Overheating While Browsing**: Changed boot/idle clocks to `ondemand` (`408–1296 MHz` CPU) and `simple_ondemand` (`200–520 MHz` GPU) with `dmc_ondemand`, fixed `sys_set_governor()` clamping `ondemand` min freq to 1.296 GHz, defaulted `gpu_perf=false`, throttled telemetry sampling to 1 Hz, and added adaptive idle frame pacing (60 FPS active / 15 FPS idle after 1.2s). Full `performance` boost runs only during gameplay.
+- **Fixed Power & System Menu**: Moved runtime IPC out of sticky-bit `/dev/shm/*` into non-sticky `/dev/shm/dliiiv/` (`0777`, owned by `ark`), monitored all `KEY_POWER` evdev devices simultaneously, lowered hold trigger to **2.5s**, handled `ev.value==2` repeats, routed `poweroff`/`reboot`/`suspend` through root-privileged `dliiiv-powerd` via `/dev/shm/dliiiv/power_action.cmd`, eliminated duplicate `--power-menu` spawns, and added 1.2s dismiss cooldown + clean black screen hold on shutdown/reboot.
+- **Exact ZyperOS Animated Console Sprites (`src/sys_sprites.c`)**: Added all 187 assets (62 animated spritesheet atlases, 62 crisp `256x256` still icons, 63 JSON frame timing manifests) under `/roms/.dliiiv/systems/`. Only 1 active atlas stays in VRAM with 140 ms scroll debounce.
+- **Clean Uncluttered UI & ZyperOS Battery Icon**: Replaced heavy boxed top/bottom bars with open minimalist chrome, sleek accent underline tabs, crisp 3-arc Wi-Fi mark, and exact ZyperOS rounded-outline battery icon (`Icon Only`, `Icon + %`, `Compact %`).
+- **6-Category Settings Panel**: Added clean left category rail (`Connections`, `Display`, `Sound`, `Controls`, `Games`, `System`).
+- **Interactive Welcome Screen**: Holds smoothly at low CPU with a glowing `PRESS ANY BUTTON TO CONTINUE` prompt until the user presses any button (with 0.45s anti-bounce guard).
+
 ## [2.0.0] - 2026-12-22
 ### Major Release: Complete Standalone OS
 - **Standalone Boot Architecture**: Replaced all EmulationStation / dArkOS4clone boot hooks, drop-ins, scripts, and branding with native `dliiiv-os.service`, `dliiiv-powerd.service`, `dliiiv-hw-init.service`, `dliiiv-bootsplash.service`, and `/opt/dliiiv/dliiiv_launch.sh` (direct sysfs CPU/GPU scaling, zero `perfmax`/`perfnorm` dependency).
