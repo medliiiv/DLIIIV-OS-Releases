@@ -5,10 +5,10 @@
   <p><strong>A standalone, zero-lag, Liquid Glass gaming console OS engineered from the ground up in pure C for the R36 Ultra X (1024&times;768 IPS).</strong></p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-v2.1.0-BEF23C?style=for-the-badge" alt="v2.1.0" />
+    <img src="https://img.shields.io/badge/version-v2.2.0-BEF23C?style=for-the-badge" alt="v2.2.0" />
     <img src="https://img.shields.io/badge/device-R36%20Ultra%20X-7C4DFF?style=for-the-badge" alt="R36 Ultra X" />
-    <img src="https://img.shields.io/badge/thermal-Cool%20Idle%20%2F%20Game%20Boost-34D366?style=for-the-badge" alt="Cool Idle" />
-    <img src="https://img.shields.io/badge/sprites-ZyperOS%20Animated-00E5FF?style=for-the-badge" alt="Animated Sprites" />
+    <img src="https://img.shields.io/badge/icons-Phosphor%20%2B%20Kenney-00E5FF?style=for-the-badge" alt="Phosphor and Kenney Icons" />
+    <img src="https://img.shields.io/badge/themes-6%20Animated%20Themes-C864FF?style=for-the-badge" alt="6 Animated Themes" />
   </p>
 </div>
 
@@ -21,7 +21,7 @@
     <td align="center" width="50%">
       <img src="assets/showcase/01-home-spotlight.png" alt="Clean Spotlight Home & ZyperOS Animated Sprites" width="100%" /><br />
       <strong>Clean Spotlight Home &amp; Animated Console Sprites</strong><br />
-      <sub>Exact ZyperOS spritesheets, minimalist top bar &amp; ZyperOS battery icon</sub>
+      <sub>Liquid Glass theme, Phosphor Duotone nav icons, Kenney prompts &amp; ZyperOS sprites</sub>
     </td>
     <td align="center" width="50%">
       <img src="assets/showcase/02-game-carousel.png" alt="Game Library CoverFlow Carousel" width="100%" /><br />
@@ -33,7 +33,7 @@
     <td align="center" width="50%">
       <img src="assets/showcase/03-theme-sound-studio.png" alt="Theme & Sound Studio" width="100%" /><br />
       <strong>Theme &amp; Sound Studio</strong><br />
-      <sub>6 signature themes, PS5/Xbox SFX packs, custom fonts &amp; boot videos</sub>
+      <sub>Abyssal Aurora curtains, live color morphing, SFX packs, custom fonts &amp; boot videos</sub>
     </td>
     <td align="center" width="50%">
       <img src="assets/showcase/04-rgb-studio.png" alt="RGB Studio" width="100%" /><br />

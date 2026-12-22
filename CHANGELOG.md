@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.2.0] - 2026-12-22
+### Phosphor Duotone + Kenney Icon Engine, Theme Overhaul & Fluid Animations
+- **63-Icon Native Tinted Engine (`src/ui_icons.c`)**: Extracted and normalized **51 Phosphor Duotone** UI icons (`64x64` RGBA8 white-RGB alpha masks) and **12 Kenney** handheld button prompts (`48x48` `A`, `B`, `X`, `Y`, `L1`, `R1`, `L2`, `R2`, D-Pad, Stick, `START`, `SELECT`) from the user's `assets/` packs (`38.6 KB` total). All icons tint dynamically via SDL2 `SetTextureColorMod` across every theme and accent.
+- **Icons Wired Everywhere**: Added crisp icons across the Top Bar (8 nav tabs + Wi-Fi), Bottom Hint Bar (Kenney button prompts), Home Spotlight (`A` CTA), Power & System Menu (all 6 tiles + brightness sun), System Console (4 sub-tabs + 6 left category rail rows), File Manager (9 Quick Places + 10 file-type badges), DLIIIV MP3 Studio (header status, 5 transport buttons, favorite hearts, album placeholder, 13-row START menu), Library/Ports favorites, and Crash/Freeze badge.
+- **Flagship Theme Overhaul & Live Color Morphing**:
+  - Added smooth real-time color morphing (`cur_bg`, `cur_ac1`, `cur_ac2`) when switching themes or accents.
+  - **Liquid Glass**: Animated optical specular sheen, drifting caustic arcs, top light-catch, and dual cyan/violet bottom refraction rim.
+  - **Ivory Light**: Eliminated hardcoded dark cards across Library, Ports, RGB Studio, Movies, Live Perf, Controls, Settings, Power Menu, and Wi-Fi Scanner for crystal-clear warm gallery ceramic contrast.
+  - **Abyssal Aurora**: Animated undulating vertical Aurora Borealis light curtains.
+  - **Solar Ember**: Warm bottom volcanic horizon bloom and brushed-copper card rims.
+  - **Cyber Prism**: Smoothly scrolling perspective synthwave horizon grid with dual holographic prism rims.
+- **Fluid Spring Animations (Cool-Idle Safe)**: Added directional Home hero slide + scale settle + gentle levitation, gliding Home dock underline pill, gliding Settings Category Rail & Theme Studio highlights, gliding File Manager row bar, staggered cascade entrance on all 6 Power Menu tiles, bass-reactive MP3 album halo, and smooth Wi-Fi/Modal entrance springs. Idle `>1.2s` still drops smoothly to ~15 FPS so the RK3326 stays cool.
+- **Refreshed Showcase & Payload**: Updated `r36ux_payload.tar.gz` to bundle all 63 icons and re-rendered v2.2.0 showcase screenshots across Liquid Glass, Abyssal Aurora, Ivory Light, and Cyber Prism.
+
 ## [2.1.0] - 2026-12-22
 ### Thermal, Power Menu & Clean ZyperOS Redesign
 - **Fixed Overheating While Browsing**: Changed boot/idle clocks to `ondemand` (`408–1296 MHz` CPU) and `simple_ondemand` (`200–520 MHz` GPU) with `dmc_ondemand`, fixed `sys_set_governor()` clamping `ondemand` min freq to 1.296 GHz, defaulted `gpu_perf=false`, throttled telemetry sampling to 1 Hz, and added adaptive idle frame pacing (60 FPS active / 15 FPS idle after 1.2s). Full `performance` boost runs only during gameplay.
